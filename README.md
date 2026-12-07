@@ -30,7 +30,7 @@ If you have never used the code before, follow these four steps.
 Either clone the repository:
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/kwameyeboah3/Path-YOLO.git
 cd Path-YOLO
 ```
 
@@ -190,10 +190,9 @@ Path-YOLO/
 ├── README.md
 ├── requirements.txt
 ├── requirements-optional.txt
-├── VERSION
+├── SHA256SUMS.txt
 ├── MODEL_CARD.md
 ├── LICENSE_NOTICE.md
-├── CHANGELOG.md
 ├── src/
 │   └── path_yolo.py
 ├── models/
@@ -213,9 +212,7 @@ Path-YOLO/
 │   ├── INSTALLATION.md
 │   ├── OUTPUTS.md
 │   ├── TROUBLESHOOTING.md
-│   ├── PUBLIC_WSI_DATA.md
-│   ├── PORTABILITY_CHANGES.md
-│   └── PUBLIC_RELEASE_CHECKLIST.md
+│   └── PUBLIC_WSI_DATA.md
 └── outputs/
     └── .gitkeep
 ```
@@ -287,4 +284,4 @@ For the public WSI dataset linked above, follow the citation instructions on the
 
 ## License
 
-A public software license has **not yet been selected for this release candidate**.
+The [license notice](LICENSE_NOTICE.md) records the licensing status of [Path-YOLO v1.0.0](https://github.com/kwameyeboah3/Path-YOLO/releases/tag/v1.0.0).

@@ -1,4 +1,4 @@
 # License Notice
 
-No open-source software license has been assigned to this release candidate yet.
+The [Path-YOLO v1.0.0 release](https://github.com/kwameyeboah3/Path-YOLO/releases/tag/v1.0.0) does not specify an open-source software license.
 
