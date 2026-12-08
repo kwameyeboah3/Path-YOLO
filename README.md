@@ -284,4 +284,4 @@ For the public WSI dataset linked above, follow the citation instructions on the
 
 ## License
 
-The [license notice](LICENSE_NOTICE.md) records the licensing status of [Path-YOLO v1.0.0](https://github.com/kwameyeboah3/Path-YOLO/releases/tag/v1.0.0).
+Repository source code is provided under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE). See [LICENSE_NOTICE.md](LICENSE_NOTICE.md) for important third-party, model-weight, and institutional-rights qualifications. Ultralytics YOLO is subject to its own [licensing terms](https://www.ultralytics.com/license).
